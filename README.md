@@ -1,5 +1,19 @@
 # ZoneProtes
 
+## 3.0.0-beta1 · 2026-11-28 build
+
+### English
+
+Install both November 28 files together. The Bastion Codex opens with B or `/prote`. This build synchronizes the obelisk catalog with clients and reports the actual protected dimensions in item tooltips. Back up the world's claims and flags before migrating. ZoneCore integration is optional on the server.
+
+### Español
+
+Instala juntos los dos archivos fechados el 28 de noviembre. Abre el Códice del Bastión con B o `/prote`. Esta compilación sincroniza el catálogo de obeliscos y muestra el área real protegida en su descripción. Respalda las regiones y sus reglas antes de migrar. ZoneCore es opcional en servidor.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/zoneprotes)
+
+## Earlier documentation / Documentación anterior
+
 Player-owned protection regions with members, flags and administrative claim inspection.
 
 Regiones protegidas de jugadores con miembros, flags y consulta administrativa de protecciones.
