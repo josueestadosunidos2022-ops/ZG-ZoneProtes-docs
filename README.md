@@ -1,5 +1,19 @@
 # ZoneProtes
 
+## 3.0.0-beta2
+
+### English
+
+Bastions now have a Portal rule for portal ignition, travel and arrivals. Beta2 improves compatibility with pistons, moving Create structures and Botania activity inside a claim. Install the matching beta2 client and server files together. Back up the world and the claim configuration before upgrading.
+
+### Español
+
+Los bastiones incorporan el edicto Portales para controlar el encendido, los viajes y las llegadas. La beta2 mejora la compatibilidad con pistones, estructuras móviles de Create y automatización de Botania dentro del bastión. Instala juntos el cliente y el servidor beta2. Respalda el mundo y la configuración de protecciones antes de actualizar.
+
+[Files on CurseForge / Archivos en CurseForge](https://www.curseforge.com/minecraft/mc-mods/zoneprotes/files)
+
+## Previous documentation / Documentación anterior
+
 ## 3.0.0-beta1 · 2026-11-28 build
 
 ### English
