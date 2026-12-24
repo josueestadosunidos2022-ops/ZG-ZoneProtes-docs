@@ -1,5 +1,21 @@
 # ZoneProtes
 
+## Current version / Versión actual: 3.0.0-beta5
+
+### English
+
+Bastion fire, spread and portal rules apply independently, including portal ignition with supported mod items. Use matching beta5 client and server files.
+
+### Español
+
+Los edictos de fuego, propagación y portales del bastión actúan por separado, incluido el encendido con objetos de mods compatibles. Usa juntos cliente y servidor beta5.
+
+[Files on CurseForge / Archivos en CurseForge](https://www.curseforge.com/projects/1738057/files)
+
+## Previous documentation / Documentación anterior
+
+The versions named below are historical. / Las versiones citadas abajo son históricas.
+
 ## 3.0.0-beta2
 
 ### English
@@ -32,7 +48,7 @@ Player-owned protection regions with members, flags and administrative claim ins
 
 Regiones protegidas de jugadores con miembros, flags y consulta administrativa de protecciones.
 
-## Current release / Entrega actual — 2026-11-06
+## Release / Entrega — 2026-11-06
 
 Minecraft **1.20.1**, Forge **47.x** (47.4.x for this release set), Java **17**. File availability follows CurseForge approval. / Disponibilidad de archivos según aprobación de CurseForge.
 
